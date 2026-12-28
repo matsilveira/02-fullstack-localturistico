@@ -1,16 +1,16 @@
-# Conheça Busan 🇰🇷
+# Discover Busan 🇰🇷
 
-Uma página de turismo sobre Busan, na Coreia do Sul, com uma introdução à cidade e três lugares para visitar.
+A travel page about Busan, South Korea, with an introduction to the city and three places to visit.
 
-Projeto 02 do curso Full Stack da Rocketseat, feito com HTML e CSS.
+Project 02 of Rocketseat's Full Stack course, built with HTML and CSS.
 
-<img src=".github/preview.png" alt="Conheça Busan 🇰🇷" width="800">
+<img src=".github/preview.png" alt="Discover Busan 🇰🇷" width="800">
 
-## O que pratiquei
+## What I practiced
 
-- Organização do conteúdo em seções
-- HTML semântico, imagens e estilo com CSS
+- Organizing content into sections
+- Semantic HTML, images and CSS styling
 
-## Como ver
+## How to view
 
-Baixe o repositório e abra o `index.html` no navegador.
+Download the repository and open `index.html` in your browser.
